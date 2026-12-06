@@ -1,0 +1,1 @@
+Esto es como hacer un slide más o menos, tiene el adaptado a móviles como también una idea en especifica, esta adaptado a lo que es lo que me gusta que son los videojuegos, y he puesto como unos 7 títulos que me gustan.
